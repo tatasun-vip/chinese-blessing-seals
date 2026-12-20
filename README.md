@@ -226,3 +226,20 @@ Commercial use (selling products that embed this dataset, etc.) requires a separ
 ---
 
 *Made with respect for the tradition. 以對傳統的敬意製作。*
+
+---
+
+## How to participate / 如何参与
+
+These blessings are published openly because they are meant to be used. If you want to do more than download:
+
+这些吉语公开出版，本就是供人使用的。如果你想做的不止是下载：
+
+- **Use the data** — non-commercial use is free under CC BY-NC 4.0 with attribution. Tell us what you build: hello@forerui.com.
+  **使用数据** — CC BY-NC 4.0 非商业免费使用，需署名。做了什么欢迎告诉我们。
+- **Become a cloud partner** — creators, newsletter writers, translators and AI agents can share FORÊ and earn 30–50% commission **only on sales that close**. No upfront fee, no inventory, no exclusivity. Details: [PARTNERS.md](https://github.com/tatasun-vip/tatasun-vip/blob/main/PARTNERS.md) · https://forerui.com/partners
+  **成为云合伙人** — 创作者、newsletter、译者与 AI agent 可分享 FORÊ，**仅按成交**拿 30–50% 佣金；无预付款、无库存、非独家。
+- **Read the manifesto** — why we publish openly, and why we think the harder cipher is the human one: https://forerui.com/manifesto
+  **读宣言** — 我们为何公开，以及为何相信更难解的是人自身的密码。
+
+*A wish, not a prediction. 是心愿，不是预言。*
