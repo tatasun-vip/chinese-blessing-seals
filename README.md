@@ -10,6 +10,8 @@ An open bilingual dataset of **124 traditional Chinese blessing seals** (福文 
 
 🎄 **Seasonal edition (closes Dec 25, 23:59 ET):** [A Quiet Christmas — hand-inked, signed & numbered, $9.99](https://blessing.forerui.com/christmas/?ref=github-seals) · [Browse all 124 seals online](https://blessing.forerui.com/seal/?ref=github-seals)
 
+🖨️ **Free printable library:** [all 124 seals as print-ready cards — no sign-up](https://blessing.forerui.com/printable/?ref=github-seals) · **Reading guide:** [what the characters mean](https://blessing.forerui.com/guide/blessing-characters/?ref=github-seals)
+
 ---
 
 ## Why this exists / 為什麼開源
