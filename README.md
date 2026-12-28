@@ -239,6 +239,8 @@ These blessings are published openly because they are meant to be used. If you w
 
 这些吉语公开出版，本就是供人使用的。如果你想做的不止是下载：
 
+- **Take a free printable seal** — one hand-inked blessing (福星高照), print-ready, no cost: https://forerui.com/gift
+  **免费领一枚福文** — 宣纸朱砂金墨手绘的「福星高照」，可直接打印，免费：https://forerui.com/gift
 - **Use the data** — non-commercial use is free under CC BY-NC 4.0 with attribution. Tell us what you build: hello@forerui.com.
   **使用数据** — CC BY-NC 4.0 非商业免费使用，需署名。做了什么欢迎告诉我们。
 - **Become a cloud partner** — creators, newsletter writers, translators and AI agents can share FORÊ and earn 30–50% commission **only on sales that close**. No upfront fee, no inventory, no exclusivity. Details: [PARTNERS.md](https://github.com/tatasun-vip/tatasun-vip/blob/main/PARTNERS.md) · https://forerui.com/partners
