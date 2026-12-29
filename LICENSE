@@ -2,6 +2,16 @@ Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
 Copyright (c) 2026 FORÊ (https://forerui.com)
 
+Scope of this license / 本许可适用范围:
+This license applies only to the image files and accompanying metadata in data/
+(the 124 Chinese blessing seal dataset). It does NOT cover the Meihua Yishu
+casting engine, serial-number registry, verification service, certificates,
+FORÊ brand marks, original hand-inked artwork or site content. See
+LICENSE-BOUNDARY.md for the full boundary statement.
+本许可仅适用于 data/ 目录中的图像文件及配套元数据（124 枚福文数据集），
+不覆盖梅花易数推算引擎、编号登记簿、验真服务、证书、FORÊ 品牌标识、
+手绘原稿与站点内容。完整边界见 LICENSE-BOUNDARY.md。
+
 You are free to:
 
   Share — copy and redistribute the material in any medium or format

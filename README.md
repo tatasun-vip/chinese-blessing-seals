@@ -220,6 +220,9 @@ Commercial use (selling products that embed this dataset, etc.) requires a separ
 
 **閉源資料僅供非商業使用；商業授權請聯絡 hello@forerui.com。**
 
+**Scope of license / 授權邊界：** CC BY-NC 4.0 covers only the image files and metadata in `data/`. The Meihua Yishu casting engine, serial-number registry, verification service, certificate design, FORÊ marks and site content are **not** covered and all rights are reserved by FORÊ. Full statement: [LICENSE-BOUNDARY.md](LICENSE-BOUNDARY.md).  
+**授權邊界：** CC BY-NC 4.0 僅涵蓋 `data/` 中的圖像與中繼資料；梅花易數推算引擎、編號登記簿、驗真服務、證書設計、FORÊ 標識與網站內容**不在授權內**，權利由 FORÊ 保留。詳見 [LICENSE-BOUNDARY.md](LICENSE-BOUNDARY.md)。
+
 ---
 
 ## Related / 相關
