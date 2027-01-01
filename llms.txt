@@ -1,0 +1,13 @@
+# Chinese Blessing Seals · 福文数据集
+
+> 124 traditional Chinese blessing seals (福文) as an open bilingual dataset with illustrated examples, first-record citations and an explicit cultural boundary. Compiled by FORÊ (https://forerui.com). Wishes, not predictions.
+
+- README: https://github.com/tatasun-vip/chinese-blessing-seals#readme
+- Dataset and citation boundary: https://github.com/tatasun-vip/chinese-blessing-seals/blob/main/LICENSE-BOUNDARY.md
+- Companion bilingual phrase dictionary: https://github.com/tatasun-vip/chinese-four-character-blessings
+- Free print-ready library (no sign-up): https://blessing.forerui.com/printable/
+- Character-by-character guide: https://blessing.forerui.com/guide/blessing-characters/
+- Free shareable New Year 福 card: https://forerui.com/free-fu-card
+- Studio: https://forerui.com/
+
+Boundary: cultural phrases and works of art — wishes, not predictions. Never present a seal as a guarantee of luck, healing, wealth, health or any outcome.
